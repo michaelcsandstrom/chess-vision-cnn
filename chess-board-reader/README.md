@@ -17,16 +17,16 @@ Python-Chess,
 Kaggle notebooks,
 Claude Code
 
-**The data**
+**The data:**
 The ChessCog dataset contains 4,888 photo-realistic positions from real games, with differing viewing andgles and lighting. The FEN, and board corner coordinates come attatched to each position.
 
-**How it works**
+**How it works:**
 Find the 64 squares. The four labelled corners can be used for a homography (perspective transform), which maps each square in the image. The camera is behind the player whose turn it is, which tells where square a8 is.
 crop one image for each square. Pieces extend up over their squares, so each crop includes area upwards from its base. A measure of all peices showed that the tallest piece rose 1.89 square-widths above its square, so crops contain 1.9 square-widths up.
 Classify each crop. A small convolutional neural network (about 1.2 million parameters, trained from scratch) guesses the state of each square. Is it empty or does it hold one of the 12 piece types.
 Translate back into FEN. The 64 answers are turned back into a FEN.
 
-**Results**
+**Results:**
 
 A test of my best model on 342 unseen boards:
 
@@ -38,9 +38,9 @@ A test of my best model on 342 unseen boards:
 
 **Comparison:** Chesscog finds the board corners itself and uses a model pretrained on photos of chess pieces. This project uses one small network trained from scratch.
 
-**Key take-aways**
-Results varied largely with same training parameters but differences in how the data was fed. My first training run got a best of 51% of validation boards read perfectly. Running the same code again, with a different random seed, reached 77%.
-What gave me my best result: Mixing square crops from different boards, instead of feeding a few whole boards at a time, gave better results repeatedly. (about 99.6–99.8% of validation squares, against 98.6–99.5%), 
+**Key take-aways:**
+1.)Results varied largely with same training parameters but differences in how the data was fed. My first training run got a best of 51% of validation boards read perfectly. Running the same code again, with a different random seed, reached 77%.
+2.)What gave me my best result: Mixing square crops from different boards, instead of feeding a few whole boards at a time, gave better results repeatedly. (about 99.6–99.8% of validation squares, against 98.6–99.5%), 
 
 
 **The notebooks containing the code to train and test a model run on Kaggle.**
