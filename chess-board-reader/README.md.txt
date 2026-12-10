@@ -31,6 +31,7 @@ Translate back into FEN. The 64 answers are turned back into a FEN.
 Results
 
 A test of my best model on 342 unseen boards:
+
 | | This project | Chesscog (2021) |
 |---|---|---|
 | Squares correct | 99.64% | 99.77% |
