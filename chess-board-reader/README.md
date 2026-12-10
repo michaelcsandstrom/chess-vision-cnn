@@ -7,7 +7,7 @@ I Built this project as a learning tool to understand how image-recognition mode
 
 The majority of code in this project was written using Claude, following my method and instructions. The project was guided by research from earlier work (mostly ChessCog). I trained the model on Kaggle's GPUs
 
-The aim was to understand the full process of an AI project
+My aim was to work through the full process of an AI project
 
 **Tools used:**
 Python,
