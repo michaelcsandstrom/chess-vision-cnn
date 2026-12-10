@@ -10,11 +10,11 @@ The majority of code in this project was written using Claude, following my meth
 The aim was to understand the full process of an AI project
 
 **Tools used:**
-Python
-PyTorch
-OpenCV
-Python-Chess
-Kaggle notebooks
+Python,
+PyTorch,
+OpenCV,
+Python-Chess,
+Kaggle notebooks,
 Claude Code
 
 **The data**
