@@ -23,8 +23,7 @@ The ChessCog dataset contains 4,888 photo-realistic positions from real games, w
 **How it works:**
 Find the 64 squares. The four labelled corners can be used for a homography (perspective transform), which maps each square in the image. The camera is behind the player whose turn it is, which tells where square a8 is.
 crop one image for each square. Pieces extend up over their squares, so each crop includes area upwards from its base. A measure of all peices showed that the tallest piece rose 1.89 square-widths above its square, so crops contain 1.9 square-widths up.
-Classify each crop. A small convolutional neural network (about 1.2 million parameters, trained from scratch) guesses the state of each square. Is it empty or does it hold one of the 12 piece types.
-Translate back into FEN. The 64 answers are turned back into a FEN.
+Classify each crop. A small convolutional neural network (about 1.2 million parameters, trained from scratch) guesses the state of each square. Is it empty or does it hold one of the 12 piece types? The 64 answers are turned back into a FEN.
 
 **Results:**
 
